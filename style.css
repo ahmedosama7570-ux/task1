@@ -1,0 +1,41 @@
+.parent {
+    display: flex;
+}
+img{
+    width:380px;
+    height: 280px;
+}
+.A{
+    margin-top: 60px;
+    margin-left: 550px;
+    font-size: 23px;
+      margin-bottom: 30px;
+}
+.O{
+    margin-left: 410px;
+      margin-bottom: 40px;
+}
+.child{
+    margin-left: 50px;
+}
+.child h2{
+ margin-left: 150px;
+}
+.child1 h2{
+ margin-left: 150px;
+}
+.child2 h2{
+ margin-left: 120px;
+}
+.child1{
+    margin: 0px 10px;
+}
+.child2{
+    margin-right: 30px;
+}
+h2{
+    font-size: 20px;
+}
+p{
+font-size: 13px;
+}
